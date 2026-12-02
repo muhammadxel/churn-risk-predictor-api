@@ -1,5 +1,9 @@
 # 📉 Customer Churn & Revenue Risk Predictor (XGBoost + SHAP + FastAPI)
 
+## 🗺️ System Architecture & End-to-End Pipeline
+
+![Customer Churn & Revenue Risk Predictor Architecture](assets/architecture_flowchart.png)
+
 An end-to-end predictive machine learning and explainable AI (XAI) application that scores customer churn probability, calculates annual revenue at risk, explains individual predictions using **SHAP**, serves real-time predictions via a **FastAPI** REST API, and generates tailored retention playbooks with **Google Gemini**.
 
 ## 🏗️ Architecture & Key Components
